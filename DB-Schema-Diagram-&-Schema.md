@@ -1,6 +1,6 @@
 # **Database Schema Diagram**
 
-<img width="890" alt="aperature_dbdiagram" src="https://github.com/JonEzana/aperture/assets/127240118/0436d4c1-b9d3-4709-9e42-4b32e0f692dc">
+<img width="890" alt="aperature_dbdiagram" src="https://github.com/JonEzana/aperture_project/assets/127240118/b902696a-6f0b-4dc2-b1fe-625977166176">
 
 # **Database Schema**
 
