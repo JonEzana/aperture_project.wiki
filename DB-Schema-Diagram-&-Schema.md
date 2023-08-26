@@ -67,7 +67,6 @@
 ## `favorites`
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
-| id                | integer   | not null, primary key     |
 | photoId           | integer   | not null, foreign key     |
 | userId            | integer   | not null, foreign key     |
 
