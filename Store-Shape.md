@@ -3,6 +3,16 @@
 ```
 store = {
     session: {},
+    users: {
+        allUsers: {
+            [userId]: {
+               userData
+            }
+        },
+        singleUser: {
+            userData
+        }
+    }
     photos: {
         allPhotos: {
             [photoId]: {
