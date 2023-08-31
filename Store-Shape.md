@@ -65,7 +65,7 @@ store = {
         }
     },
     comments: {
-        user: {
+        userComments: {
             [commentId]: {
                 commentData,
                 Owner: {
@@ -76,7 +76,7 @@ store = {
                 }
             }
         },
-        photo: {
+        photoComments: {
             [commentId]: {
                 commentData,
                 Owner: {
